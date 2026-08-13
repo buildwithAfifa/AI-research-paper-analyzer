@@ -1,5 +1,5 @@
 streamlit
 PyMuPDF
-transformers
+transformers<5
 torch
 sentencepiece
