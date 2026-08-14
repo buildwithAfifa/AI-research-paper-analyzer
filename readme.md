@@ -16,14 +16,6 @@ Upload any academic research paper (PDF) and get an AI-generated summary, keywor
 ## Tech Stack
 Python · Streamlit · PyMuPDF · Hugging Face Transformers + PyTorch (DistilBART)
 
-## Run locally
-```bash
-git clone https://github.com/buildwithAfifa/AI-research-paper-analyzer.git
-cd AI-research-paper-analyzer
-pip install -r requirements.txt
-streamlit run app.py
-```
-
 ## Known Limitations
 - Text-based PDFs only (no OCR for scanned papers)
 - Best results on papers with a clear Abstract/Conclusion section
@@ -31,3 +23,4 @@ streamlit run app.py
 
 ---
 Built by Afifa
+Github - buildwithAfifa
